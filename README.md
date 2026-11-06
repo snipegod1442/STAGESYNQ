@@ -40,4 +40,4 @@ are in `script_engine.py`. Optional Ndot font: put the font file in `fonts/`.
 `main.py` start, `ui.py` interface, `setup_dialog.py` sounds & colours window, `speech_engine.py` mic + Whisper + matching,
 `script_engine.py` script parsing and tracking, `cues.py` the saved sound list, `audio_engine.py` playback.
 
-MIT licence.
+MIT license.
