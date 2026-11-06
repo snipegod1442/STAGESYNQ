@@ -1,0 +1,7 @@
+# Which audio input the app listens to.
+# Leave this file with only comments to keep the default (the VB-Cable "CABLE Output" device).
+# To listen to something else, write ONE line below: part of the device name, or its number
+# from `python check_setup.py`. Examples (remove the # to use one):
+#
+# Voicemeeter Out B1
+# 19

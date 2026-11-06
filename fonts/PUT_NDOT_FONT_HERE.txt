@@ -1,0 +1,4 @@
+Optional: copy the Ndot font file (a .ttf or .otf whose file name contains "ndot",
+for example Ndot-57.ttf) into this folder. The app finds it automatically on the next start
+and uses it for headings, buttons and sound pads. Without it, the app uses the built-in
+dot-matrix drawing, so nothing breaks if the file is absent.

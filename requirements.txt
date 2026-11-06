@@ -1,0 +1,8 @@
+openai-whisper
+rapidfuzz
+sounddevice
+soundfile
+numpy
+customtkinter
+python-docx
+pdfplumber

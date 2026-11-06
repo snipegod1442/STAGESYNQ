@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+heard_log.txt
+settings.json
+project.json
+sounds/*
+!sounds/.gitkeep
+script/*
+!script/.gitkeep
+fonts/*.ttf
+fonts/*.otf
